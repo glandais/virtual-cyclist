@@ -1,5 +1,7 @@
 # 🚴‍♂️ Virtual Cyclist
 
+> **⚠️ Deprecated.** This library is replaced by [vcyclist](https://github.com/glandais/vcyclist), published on npm as [`@glandais/vcyclist-engine`](https://www.npmjs.com/package/@glandais/vcyclist-engine). Use vcyclist for new projects. To move an existing one, follow the [migration guide](https://github.com/glandais/virtual-cyclist/blob/develop/MIGRATION.md), which also lists what vcyclist does not cover yet.
+
 A TypeScript library for realistic cycling simulations based on GPS data and physics. Analyzes GPX files, corrects elevation data, computes safe speeds, and simulates virtual cycling with accurate power models.
 
 [![npm version](https://img.shields.io/npm/v/@glandais/virtual-cyclist.svg)](https://www.npmjs.com/package/@glandais/virtual-cyclist)
